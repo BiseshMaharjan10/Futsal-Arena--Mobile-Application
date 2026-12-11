@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:futsal_arena/pages/login_page.dart';
+import 'package:futsal_arena/pages/onboarding_1_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SplashPage extends StatefulWidget {
@@ -20,7 +20,7 @@ class _SplashPageState extends State<SplashPage> {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const LoginPage()),
+        MaterialPageRoute(builder: (context) => const OnboardingPage()),
       );
     });
   }

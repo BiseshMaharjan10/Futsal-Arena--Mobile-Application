@@ -1,4 +1,4 @@
-import 'package:futsal_arena/pages/dashboard_page.dart';
+import 'package:futsal_arena/pages/login_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class OnboardingPage extends StatefulWidget {
@@ -23,7 +23,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
     } else {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const DashboardPage()),
+        MaterialPageRoute(builder: (context) => const LoginPage()),
       );
     }
   }

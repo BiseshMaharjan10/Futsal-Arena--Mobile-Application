@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:futsal_arena/pages/login_page.dart';
 
 class RegistrationPage extends StatefulWidget {
   const RegistrationPage({super.key});
@@ -127,7 +128,14 @@ class _RegistrationPageState extends State<RegistrationPage> {
               const SizedBox(height: 8),
               Center(
                 child: TextButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const LoginPage(),
+                      ),
+                    );
+                  },
                   style: TextButton.styleFrom(foregroundColor: Colors.black),
                   child: const Text('Already have an account? Sign In'),
                 ),
